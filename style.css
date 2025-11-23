@@ -1,0 +1,29 @@
+html
+{
+    background: #ff8de6;
+}
+    body{
+        border-image: round;
+        background: #cd1e95;
+        color:#f0e4e4
+    }
+    a:link, a:visited{
+        text-decoration: none;
+        margin: 20px;
+        background-color: #ffa9fb;
+        color: black;
+        border: 2px solid rgb(116, 0, 145);
+        padding: 10px 20px;
+        display: inline-block;
+    }
+    a:hover, a:active{
+        background-color: #4b0039;
+        color: #f0e4e4;
+    }
+    p{
+        color: #f0e4e4;
+
+    }
+    p.double{border-style: double
+    }
+    
